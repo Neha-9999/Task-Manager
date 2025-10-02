@@ -1,0 +1,5 @@
+{
+  "name": "Project Task Manager",
+  "description": "A frontend application to demonstrate a secure, scalable backend system with user authentication, role-based access, and CRUD functionality for tasks.",
+  "requestFramePermissions": []
+}
